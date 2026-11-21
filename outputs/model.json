@@ -1,0 +1,571 @@
+{
+  "version": "2026-11-20",
+  "pretest_probability": 0.1,
+  "probability_cap": 0.99,
+  "formula": "odds = p0/(1-p0) * 2^(total/2); probability = min(odds/(1+odds), 0.99)",
+  "levels": [
+    {
+      "name": "Low",
+      "min": 0,
+      "max": 0.3
+    },
+    {
+      "name": "Moderate",
+      "min": 0.3,
+      "max": 0.6
+    },
+    {
+      "name": "High",
+      "min": 0.6,
+      "max": 1.01
+    }
+  ],
+  "severity_tiers": [
+    [
+      1.0,
+      0.0
+    ],
+    [
+      1.5,
+      0.34
+    ],
+    [
+      2.0,
+      0.67
+    ],
+    [
+      999,
+      1.0
+    ]
+  ],
+  "features": [
+    {
+      "id": "fever_fatigue",
+      "label": "Fever / fatigue",
+      "group": "General",
+      "points": -1,
+      "pct_sarcoidosis": 0.704,
+      "pct_other": 0.818
+    },
+    {
+      "id": "night_sweats",
+      "label": "Night sweats",
+      "group": "General",
+      "points": -1,
+      "pct_sarcoidosis": 0.208,
+      "pct_other": 0.0
+    },
+    {
+      "id": "weight_loss",
+      "label": "Weight loss",
+      "group": "General",
+      "points": -1,
+      "pct_sarcoidosis": 0.417,
+      "pct_other": 0.5
+    },
+    {
+      "id": "muscle_pain",
+      "label": "Muscle pain",
+      "group": "General",
+      "points": 0,
+      "pct_sarcoidosis": 0.364,
+      "pct_other": 0.5
+    },
+    {
+      "id": "joint_back_pain",
+      "label": "Joint / back pain",
+      "group": "General",
+      "points": 2,
+      "pct_sarcoidosis": 0.393,
+      "pct_other": 0.0
+    },
+    {
+      "id": "dry_cough",
+      "label": "Dry cough",
+      "group": "Chest",
+      "points": 2,
+      "pct_sarcoidosis": 0.667,
+      "pct_other": 0.222
+    },
+    {
+      "id": "shortness_of_breath",
+      "label": "Shortness of breath",
+      "group": "Chest",
+      "points": 1,
+      "pct_sarcoidosis": 0.706,
+      "pct_other": 0.5
+    },
+    {
+      "id": "palpitations_heart_block",
+      "label": "Palpitations / heart block",
+      "group": "Chest",
+      "points": 1,
+      "pct_sarcoidosis": 0.417,
+      "pct_other": 0.5
+    },
+    {
+      "id": "skin_lesions_itching",
+      "label": "Skin lesions / itching",
+      "group": "Skin, nose & mouth",
+      "points": 3,
+      "pct_sarcoidosis": 0.667,
+      "pct_other": 0.25
+    },
+    {
+      "id": "blocked_nose",
+      "label": "Blocked nose",
+      "group": "Skin, nose & mouth",
+      "points": 1,
+      "pct_sarcoidosis": 0.222,
+      "pct_other": 0.167
+    },
+    {
+      "id": "oral_ulcers",
+      "label": "Oral ulcers",
+      "group": "Skin, nose & mouth",
+      "points": 1,
+      "pct_sarcoidosis": 0.2,
+      "pct_other": 0.2
+    },
+    {
+      "id": "abdominal_pain",
+      "label": "Abdominal pain",
+      "group": "Abdomen",
+      "points": 0,
+      "pct_sarcoidosis": 0.367,
+      "pct_other": 0.4
+    },
+    {
+      "id": "chronic_diarrhea",
+      "label": "Chronic diarrhea",
+      "group": "Abdomen",
+      "points": -2,
+      "pct_sarcoidosis": 0.083,
+      "pct_other": 0.4
+    },
+    {
+      "id": "nausea_vomiting",
+      "label": "Nausea / vomiting",
+      "group": "Abdomen",
+      "points": 0,
+      "pct_sarcoidosis": 0.714,
+      "pct_other": 0.5
+    },
+    {
+      "id": "jaundice",
+      "label": "Jaundice",
+      "group": "Abdomen",
+      "points": 0,
+      "pct_sarcoidosis": 0.385,
+      "pct_other": 0.0
+    },
+    {
+      "id": "enlarged_liver",
+      "label": "Enlarged liver",
+      "group": "Abdomen",
+      "points": 0,
+      "pct_sarcoidosis": 0.15,
+      "pct_other": 0.125
+    },
+    {
+      "id": "enlarged_spleen",
+      "label": "Enlarged spleen",
+      "group": "Abdomen",
+      "points": 0,
+      "pct_sarcoidosis": 0.167,
+      "pct_other": 0.0
+    },
+    {
+      "id": "enlarged_lymph_nodes",
+      "label": "Enlarged lymph nodes",
+      "group": "Other",
+      "points": 2,
+      "pct_sarcoidosis": 0.429,
+      "pct_other": 0.111
+    },
+    {
+      "id": "nerve_pain_numbness",
+      "label": "Nerve pain / numbness",
+      "group": "Other",
+      "points": 0,
+      "pct_sarcoidosis": 0.273,
+      "pct_other": 0.4
+    },
+    {
+      "id": "paralysis_weakness",
+      "label": "Paralysis / weakness",
+      "group": "Other",
+      "points": 1,
+      "pct_sarcoidosis": 0.75,
+      "pct_other": 1.0
+    },
+    {
+      "id": "imaging_enlarged_chest_lymph_nodes",
+      "label": "Imaging: enlarged chest lymph nodes",
+      "group": "Imaging & tests",
+      "points": 3,
+      "pct_sarcoidosis": 0.696,
+      "pct_other": 0.8
+    },
+    {
+      "id": "imaging_lung_nodules_infiltrates",
+      "label": "Imaging: lung nodules / infiltrates",
+      "group": "Imaging & tests",
+      "points": 1,
+      "pct_sarcoidosis": 0.619,
+      "pct_other": 0.75
+    },
+    {
+      "id": "heart_tests_abnormal_ecg_echo_mri",
+      "label": "Heart tests abnormal (ECG / echo / MRI)",
+      "group": "Imaging & tests",
+      "points": 1,
+      "pct_sarcoidosis": 1.0,
+      "pct_other": 1.0
+    },
+    {
+      "id": "liver_tests_abnormal",
+      "label": "Liver tests abnormal",
+      "group": "Imaging & tests",
+      "points": 1,
+      "pct_sarcoidosis": 1.0,
+      "pct_other": null
+    }
+  ],
+  "labs": [
+    {
+      "id": "ace",
+      "label": "ACE",
+      "unit": "U/L",
+      "low": 8,
+      "high": 52,
+      "direction": "high",
+      "max_points": 5
+    },
+    {
+      "id": "serum_calcium",
+      "label": "Serum calcium",
+      "unit": "mg/dL",
+      "low": 8.5,
+      "high": 10.5,
+      "direction": "high",
+      "max_points": 4
+    },
+    {
+      "id": "lymphocyte_count",
+      "label": "Lymphocyte count",
+      "unit": "x10^3/uL",
+      "low": 1.0,
+      "high": 4.8,
+      "direction": "low",
+      "max_points": 2
+    },
+    {
+      "id": "alp",
+      "label": "ALP",
+      "unit": "U/L",
+      "low": 44,
+      "high": 147,
+      "direction": "high",
+      "max_points": 2
+    },
+    {
+      "id": "crp",
+      "label": "CRP",
+      "unit": "mg/L",
+      "low": 0,
+      "high": 5,
+      "direction": "high",
+      "max_points": 1
+    },
+    {
+      "id": "esr",
+      "label": "ESR",
+      "unit": "mm/hr",
+      "low": 0,
+      "high": 20,
+      "direction": "high",
+      "max_points": 1
+    },
+    {
+      "id": "ldh",
+      "label": "LDH",
+      "unit": "U/L",
+      "low": 140,
+      "high": 280,
+      "direction": "high",
+      "max_points": 1
+    },
+    {
+      "id": "wbc",
+      "label": "WBC",
+      "unit": "x10^3/uL",
+      "low": 4.0,
+      "high": 11.0,
+      "direction": "high",
+      "max_points": 1
+    }
+  ],
+  "stats": {
+    "total_cases": 46,
+    "sarcoidosis_cases": 35,
+    "other_cases": 11,
+    "lookalike_diseases": [
+      "Biclonal Lymphoma",
+      "Biventricular Arrhythmogenic Cardiomyopathy (AC)",
+      "Cat scratch disease",
+      "Crohn's Disease & Biermer's Disease",
+      "Genetic Dilated Cardiomyopathy",
+      "Hodgkin’s lymphoma",
+      "MOG Antibody-Associated Disorder (MOGAD)",
+      "pulmonary tuberculosis",
+      "Tularemia",
+      "Whipple’s Disease"
+    ],
+    "avg_age": 48.5,
+    "age_min": 0.75,
+    "age_max": 85.0,
+    "age_groups": {
+      "Under 18": 2,
+      "18-39": 7,
+      "40-59": 17,
+      "60+": 7
+    },
+    "female": 24,
+    "male": 11,
+    "diagnostic_time_months": {
+      "avg": 14.5,
+      "median": 6.0,
+      "max": 156.0,
+      "values": [
+        1.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        4.0,
+        4.0,
+        5.0,
+        5.0,
+        6.0,
+        6.0,
+        6.0,
+        6.0,
+        6.0,
+        6.0,
+        7.0,
+        8.0,
+        10.0,
+        12.0,
+        12.0,
+        12.0,
+        12.0,
+        12.0,
+        18.0,
+        24.0,
+        24.0,
+        36.0,
+        156.0
+      ]
+    },
+    "most_frequent": [
+      {
+        "label": "Fever / fatigue",
+        "count": 19,
+        "out_of": 35
+      },
+      {
+        "label": "Imaging: enlarged chest lymph nodes",
+        "count": 16,
+        "out_of": 35
+      },
+      {
+        "label": "Nausea / vomiting",
+        "count": 15,
+        "out_of": 35
+      },
+      {
+        "label": "Imaging: lung nodules / infiltrates",
+        "count": 13,
+        "out_of": 35
+      },
+      {
+        "label": "Shortness of breath",
+        "count": 12,
+        "out_of": 35
+      },
+      {
+        "label": "Joint / back pain",
+        "count": 11,
+        "out_of": 35
+      },
+      {
+        "label": "Abdominal pain",
+        "count": 11,
+        "out_of": 35
+      },
+      {
+        "label": "Weight loss",
+        "count": 10,
+        "out_of": 35
+      },
+      {
+        "label": "Dry cough",
+        "count": 10,
+        "out_of": 35
+      },
+      {
+        "label": "Skin lesions / itching",
+        "count": 10,
+        "out_of": 35
+      },
+      {
+        "label": "Enlarged lymph nodes",
+        "count": 6,
+        "out_of": 35
+      },
+      {
+        "label": "Night sweats",
+        "count": 5,
+        "out_of": 35
+      },
+      {
+        "label": "Jaundice",
+        "count": 5,
+        "out_of": 35
+      },
+      {
+        "label": "Palpitations / heart block",
+        "count": 5,
+        "out_of": 35
+      },
+      {
+        "label": "Heart tests abnormal (ECG / echo / MRI)",
+        "count": 5,
+        "out_of": 35
+      },
+      {
+        "label": "Muscle pain",
+        "count": 4,
+        "out_of": 35
+      },
+      {
+        "label": "Enlarged spleen",
+        "count": 3,
+        "out_of": 35
+      },
+      {
+        "label": "Enlarged liver",
+        "count": 3,
+        "out_of": 35
+      },
+      {
+        "label": "Nerve pain / numbness",
+        "count": 3,
+        "out_of": 35
+      },
+      {
+        "label": "Paralysis / weakness",
+        "count": 3,
+        "out_of": 35
+      },
+      {
+        "label": "Liver tests abnormal",
+        "count": 3,
+        "out_of": 35
+      },
+      {
+        "label": "Chronic diarrhea",
+        "count": 2,
+        "out_of": 35
+      },
+      {
+        "label": "Blocked nose",
+        "count": 2,
+        "out_of": 35
+      },
+      {
+        "label": "Oral ulcers",
+        "count": 2,
+        "out_of": 35
+      }
+    ]
+  },
+  "test_vectors": [
+    {
+      "input": {
+        "symptoms": [],
+        "labs": {}
+      },
+      "expected_total": 0,
+      "expected_probability_pct": 10
+    },
+    {
+      "input": {
+        "symptoms": [
+          "imaging_enlarged_chest_lymph_nodes",
+          "dry_cough",
+          "skin_lesions_itching",
+          "joint_back_pain"
+        ],
+        "labs": {}
+      },
+      "expected_total": 10,
+      "expected_probability_pct": 78
+    },
+    {
+      "input": {
+        "symptoms": [
+          "night_sweats",
+          "weight_loss"
+        ],
+        "labs": {}
+      },
+      "expected_total": -2,
+      "expected_probability_pct": 5
+    },
+    {
+      "input": {
+        "symptoms": [
+          "imaging_enlarged_chest_lymph_nodes",
+          "dry_cough",
+          "skin_lesions_itching"
+        ],
+        "labs": {
+          "ace": 110
+        }
+      },
+      "expected_total": 13,
+      "expected_probability_pct": 91
+    },
+    {
+      "input": {
+        "symptoms": [
+          "fever_fatigue"
+        ],
+        "labs": {
+          "ace": 60,
+          "serum_calcium": 11.2,
+          "crp": 4
+        }
+      },
+      "expected_total": 2,
+      "expected_probability_pct": 18
+    },
+    {
+      "input": {
+        "symptoms": [
+          "shortness_of_breath"
+        ],
+        "labs": {
+          "lymphocyte_count": 0.6,
+          "ldh": 300
+        }
+      },
+      "expected_total": 2,
+      "expected_probability_pct": 18
+    }
+  ],
+  "disclaimer": "Research prototype for a student competition. It estimates a likelihood and does not diagnose. Always confirm with a specialist and biopsy.",
+  "next_step_text": "Suggested next step: rule out TB and lymphoma, then refer for chest CT and biopsy."
+}

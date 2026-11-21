@@ -27,7 +27,7 @@ GROUPS = {
     "Skin, nose & mouth": ["Skin lesions / itching", "Blocked nose", "Oral ulcers"],
     "Abdomen": ["Abdominal pain", "Chronic diarrhea", "Nausea / vomiting", "Jaundice",
                 "Enlarged liver", "Enlarged spleen"],
-    "Other": ["Enlarged lymph nodes", "Nerve pain / numbness"],
+    "Other": ["Enlarged lymph nodes", "Nerve pain / numbness", "Paralysis / weakness"],
     "Imaging & tests": ["Imaging: enlarged chest lymph nodes", "Imaging: lung nodules / infiltrates",
                         "Heart tests abnormal (ECG / echo / MRI)", "Liver tests abnormal"],
 }

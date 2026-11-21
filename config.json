@@ -19,6 +19,7 @@
     "Shortness of breath",
     "Muscle pain",
     "Palpitations / heart block",
+    "Paralysis / weakness",
     "Skin lesions / itching",
     "Imaging: enlarged chest lymph nodes",
     "Imaging: lung nodules / infiltrates",
@@ -51,7 +52,7 @@
       "max_points": 2
     },
     "ALP": {
-      "column": null,
+      "column": "ALP (U/L)",
       "unit": "U/L",
       "low": 44,
       "high": 147,
@@ -67,7 +68,7 @@
       "max_points": 1
     },
     "ESR": {
-      "column": null,
+      "column": "ESR (mm/hr)",
       "unit": "mm/hr",
       "low": 0,
       "high": 20,
@@ -109,7 +110,12 @@
       1.0
     ]
   ],
-  "exclude_cases": [],
+  "exclude_cases": [
+    29,
+    30,
+    31,
+    50
+  ],
   "prior_points": {
     "Imaging: enlarged chest lymph nodes": 5,
     "Imaging: lung nodules / infiltrates": 2,
@@ -128,7 +134,8 @@
     "Nerve pain / numbness": 1,
     "Night sweats": -2,
     "Weight loss": -1,
-    "Fever / fatigue": -1
+    "Fever / fatigue": -1,
+    "Paralysis / weakness": 1
   },
   "prior_weight": 40,
   "min_points": -2,

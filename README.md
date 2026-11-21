@@ -3,6 +3,12 @@
 
 # Website link > https://sarcscore.streamlit.app/
 
+## Latest test (46 cases: 35 sarcoidosis, 11 look-alikes)
+Leave-one-out test (each case scored by a model that never saw it):
+AUC 0.69 · sarcoidosis caught 60% · look-alikes correctly cleared 64%.
+Round 1 (30 cases): AUC 0.62 · 42% · 55%. Full report: `outputs/Test_Results.xlsx`.
+Cases 29, 30, 31 and 50 repeat earlier patients and are excluded (`exclude_cases` in `config.json`).
+
 ## What it does
 1. Gives each symptom / finding points (-2 to 5): starts from clinical knowledge of how typical it is
    for sarcoidosis, then adjusted by the case sheet (how often it appears in sarcoidosis vs look-alike diseases).
@@ -14,15 +20,19 @@
 - `config.json` – lab normal ranges, lab max points, starting points, base chance
 - `engine.py` – the scoring logic
 - `make_outputs.py` – poster numbers + charts -> `outputs/`
+- `test_model.py` – leave-one-out test -> `outputs/Test_Results.xlsx` + `5_test_scores.png`
+- `export_model.py` – writes `outputs/model.json` for the website
 - `app.py` – web demo
 
 ## Run
     pip install -r requirements.txt
     python make_outputs.py
+    python test_model.py
+    python export_model.py
     streamlit run app.py
 
 ## Add more cases (next rounds)
-Add rows to `data/cases.xlsx` (same columns), then run `python make_outputs.py` again.
+Add rows to `data/cases.xlsx` (same columns), then run `python make_outputs.py`, `python test_model.py` and `python export_model.py` again.
 Points, stats and charts all update.
 
 ## Change normal ranges
