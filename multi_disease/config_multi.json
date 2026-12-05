@@ -1,0 +1,215 @@
+{
+  "classes": [
+    "Sarcoidosis",
+    "Tuberculosis",
+    "Lymphoma",
+    "Other"
+  ],
+  "prior_weight": 10,
+  "features": [
+    {
+      "id": "fever_fatigue",
+      "label": "Fever / fatigue",
+      "group": "General"
+    },
+    {
+      "id": "night_sweats",
+      "label": "Night sweats",
+      "group": "General"
+    },
+    {
+      "id": "weight_loss",
+      "label": "Weight loss",
+      "group": "General"
+    },
+    {
+      "id": "anorexia_nausea",
+      "label": "Loss of appetite / nausea",
+      "group": "General"
+    },
+    {
+      "id": "dyspnea",
+      "label": "Shortness of breath",
+      "group": "Chest"
+    },
+    {
+      "id": "cough",
+      "label": "Cough",
+      "group": "Chest"
+    },
+    {
+      "id": "lymph_nodes",
+      "label": "Enlarged lymph nodes",
+      "group": "Lymph / organs"
+    },
+    {
+      "id": "spleen",
+      "label": "Enlarged spleen",
+      "group": "Lymph / organs"
+    },
+    {
+      "id": "liver",
+      "label": "Enlarged liver",
+      "group": "Lymph / organs"
+    },
+    {
+      "id": "abdominal",
+      "label": "Abdominal / bowel symptoms",
+      "group": "Lymph / organs"
+    },
+    {
+      "id": "joint_bone",
+      "label": "Joint / bone pain",
+      "group": "Other"
+    },
+    {
+      "id": "skin",
+      "label": "Skin lesions",
+      "group": "Other"
+    },
+    {
+      "id": "neuro",
+      "label": "Nerve / neurological symptoms",
+      "group": "Other"
+    },
+    {
+      "id": "cxr_abnormal",
+      "label": "Abnormal chest X-ray",
+      "group": "Tests"
+    },
+    {
+      "id": "tb_test_pos",
+      "label": "Positive TB test (IGRA / TST)",
+      "group": "Tests"
+    },
+    {
+      "id": "ace_high",
+      "label": "High ACE (>52 U/L)",
+      "group": "Labs"
+    },
+    {
+      "id": "esr_high",
+      "label": "High ESR (>20 mm/h)",
+      "group": "Labs"
+    },
+    {
+      "id": "crp_high",
+      "label": "High CRP (>10 mg/L)",
+      "group": "Labs"
+    },
+    {
+      "id": "anemia",
+      "label": "Low hemoglobin (<12 g/dL)",
+      "group": "Labs"
+    },
+    {
+      "id": "ldh_high",
+      "label": "High LDH (>250 U/L)",
+      "group": "Labs"
+    },
+    {
+      "id": "wbc_high",
+      "label": "High WBC (>11 ×10⁹/L)",
+      "group": "Labs"
+    }
+  ],
+  "expert_priors": {
+    "cough": {
+      "Sarcoidosis": 0.5,
+      "Tuberculosis": 0.7,
+      "Lymphoma": 0.2,
+      "Other": 0.3
+    },
+    "lymph_nodes": {
+      "Sarcoidosis": 0.4,
+      "Tuberculosis": 0.3,
+      "Lymphoma": 0.7,
+      "Other": 0.4
+    },
+    "spleen": {
+      "Sarcoidosis": 0.1,
+      "Tuberculosis": 0.1,
+      "Lymphoma": 0.3,
+      "Other": 0.1
+    },
+    "liver": {
+      "Sarcoidosis": 0.15,
+      "Tuberculosis": 0.1,
+      "Lymphoma": 0.25,
+      "Other": 0.15
+    },
+    "joint_bone": {
+      "Sarcoidosis": 0.3,
+      "Tuberculosis": 0.1,
+      "Lymphoma": 0.1,
+      "Other": 0.15
+    },
+    "skin": {
+      "Sarcoidosis": 0.25,
+      "Tuberculosis": 0.1,
+      "Lymphoma": 0.1,
+      "Other": 0.1
+    },
+    "neuro": {
+      "Sarcoidosis": 0.1,
+      "Tuberculosis": 0.1,
+      "Lymphoma": 0.1,
+      "Other": 0.15
+    },
+    "anorexia_nausea": {
+      "Sarcoidosis": 0.2,
+      "Tuberculosis": 0.5,
+      "Lymphoma": 0.4,
+      "Other": 0.3
+    },
+    "cxr_abnormal": {
+      "Sarcoidosis": 0.9,
+      "Tuberculosis": 0.8,
+      "Lymphoma": 0.4,
+      "Other": 0.4
+    },
+    "tb_test_pos": {
+      "Sarcoidosis": 0.05,
+      "Tuberculosis": 0.85,
+      "Lymphoma": 0.1,
+      "Other": 0.1
+    },
+    "ace_high": {
+      "Sarcoidosis": 0.6,
+      "Tuberculosis": 0.15,
+      "Lymphoma": 0.1,
+      "Other": 0.1
+    },
+    "esr_high": {
+      "Sarcoidosis": 0.5,
+      "Tuberculosis": 0.8,
+      "Lymphoma": 0.7,
+      "Other": 0.5
+    },
+    "crp_high": {
+      "Sarcoidosis": 0.4,
+      "Tuberculosis": 0.8,
+      "Lymphoma": 0.6,
+      "Other": 0.6
+    },
+    "anemia": {
+      "Sarcoidosis": 0.2,
+      "Tuberculosis": 0.5,
+      "Lymphoma": 0.5,
+      "Other": 0.3
+    },
+    "ldh_high": {
+      "Sarcoidosis": 0.3,
+      "Tuberculosis": 0.3,
+      "Lymphoma": 0.7,
+      "Other": 0.3
+    },
+    "wbc_high": {
+      "Sarcoidosis": 0.1,
+      "Tuberculosis": 0.2,
+      "Lymphoma": 0.2,
+      "Other": 0.3
+    }
+  },
+  "note": "expert_priors = starting % of patients with the finding in each disease (rough clinical estimates, to be reviewed by a doctor). They weigh like 10 cases; where a disease has no records for a finding, the starting value is all the model has. Findings without expert priors start from the average across all cases."
+}
