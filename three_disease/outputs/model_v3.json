@@ -1,0 +1,1236 @@
+{
+ "version": "3.0",
+ "classes": [
+  "Sarcoidosis",
+  "Tuberculosis",
+  "Lymphoma"
+ ],
+ "colors": {
+  "Sarcoidosis": "#257de0",
+  "Tuberculosis": "#f47230",
+  "Lymphoma": "#00b894"
+ },
+ "method": "Points per finding = log2(how often the finding is seen in this disease / average of the three). Totals become percentages that add to 100. Normal or negative test results give 0 points. Lab points are scaled by how far the value is outside the normal range (1/3, 2/3, full).",
+ "symptoms": [
+  {
+   "id": "fever",
+   "label": "Fever",
+   "group": "General",
+   "points": [
+    -1.102,
+    0.694,
+    0.408
+   ],
+   "cases_recorded": [
+    0,
+    47,
+    49
+   ]
+  },
+  {
+   "id": "fatigue",
+   "label": "Fatigue",
+   "group": "General",
+   "points": [
+    -0.211,
+    0.082,
+    0.129
+   ],
+   "cases_recorded": [
+    27,
+    48,
+    52
+   ]
+  },
+  {
+   "id": "night_sweats",
+   "label": "Night sweats",
+   "group": "General",
+   "points": [
+    -1.209,
+    0.805,
+    0.404
+   ],
+   "cases_recorded": [
+    24,
+    47,
+    49
+   ]
+  },
+  {
+   "id": "weight_loss",
+   "label": "Weight loss",
+   "group": "General",
+   "points": [
+    -0.554,
+    0.549,
+    0.005
+   ],
+   "cases_recorded": [
+    24,
+    47,
+    50
+   ]
+  },
+  {
+   "id": "anorexia_nausea",
+   "label": "Loss of appetite / nausea",
+   "group": "General",
+   "points": [
+    0.235,
+    0.357,
+    -0.592
+   ],
+   "cases_recorded": [
+    21,
+    47,
+    0
+   ]
+  },
+  {
+   "id": "itching",
+   "label": "Itching (pruritus)",
+   "group": "General",
+   "points": [
+    -1.336,
+    -1.336,
+    2.673
+   ],
+   "cases_recorded": [
+    0,
+    0,
+    49
+   ]
+  },
+  {
+   "id": "cough",
+   "label": "Cough",
+   "group": "Chest & heart",
+   "points": [
+    0.315,
+    0.749,
+    -1.064
+   ],
+   "cases_recorded": [
+    15,
+    48,
+    3
+   ]
+  },
+  {
+   "id": "dyspnea",
+   "label": "Shortness of breath",
+   "group": "Chest & heart",
+   "points": [
+    0.64,
+    0.475,
+    -1.115
+   ],
+   "cases_recorded": [
+    17,
+    47,
+    49
+   ]
+  },
+  {
+   "id": "chest_pain",
+   "label": "Chest pain",
+   "group": "Chest & heart",
+   "points": [
+    0.252,
+    -0.089,
+    -0.163
+   ],
+   "cases_recorded": [
+    0,
+    47,
+    0
+   ]
+  },
+  {
+   "id": "hemoptysis",
+   "label": "Coughing blood",
+   "group": "Chest & heart",
+   "points": [
+    -0.757,
+    1.514,
+    -0.757
+   ],
+   "cases_recorded": [
+    0,
+    47,
+    0
+   ]
+  },
+  {
+   "id": "palpitations",
+   "label": "Palpitations / heart block",
+   "group": "Chest & heart",
+   "points": [
+    1.877,
+    -0.57,
+    -1.307
+   ],
+   "cases_recorded": [
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "lymph_nodes",
+   "label": "Enlarged lymph nodes",
+   "group": "Lymph nodes & abdomen",
+   "points": [
+    0.047,
+    -0.413,
+    0.366
+   ],
+   "cases_recorded": [
+    14,
+    1,
+    52
+   ]
+  },
+  {
+   "id": "mass",
+   "label": "Lump / swelling / organ mass",
+   "group": "Lymph nodes & abdomen",
+   "points": [
+    -1.713,
+    -0.713,
+    2.426
+   ],
+   "cases_recorded": [
+    0,
+    0,
+    49
+   ]
+  },
+  {
+   "id": "spleen",
+   "label": "Enlarged spleen",
+   "group": "Lymph nodes & abdomen",
+   "points": [
+    0.114,
+    -1.401,
+    1.287
+   ],
+   "cases_recorded": [
+    18,
+    0,
+    49
+   ]
+  },
+  {
+   "id": "liver",
+   "label": "Enlarged liver",
+   "group": "Lymph nodes & abdomen",
+   "points": [
+    0.361,
+    -1.362,
+    1.001
+   ],
+   "cases_recorded": [
+    20,
+    1,
+    52
+   ]
+  },
+  {
+   "id": "abdominal_pain",
+   "label": "Abdominal pain",
+   "group": "Lymph nodes & abdomen",
+   "points": [
+    0.136,
+    -0.96,
+    0.823
+   ],
+   "cases_recorded": [
+    30,
+    47,
+    49
+   ]
+  },
+  {
+   "id": "diarrhea",
+   "label": "Chronic diarrhea",
+   "group": "Lymph nodes & abdomen",
+   "points": [
+    0.038,
+    -0.519,
+    0.481
+   ],
+   "cases_recorded": [
+    24,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "jaundice",
+   "label": "Jaundice",
+   "group": "Lymph nodes & abdomen",
+   "points": [
+    1.91,
+    -1.616,
+    -0.294
+   ],
+   "cases_recorded": [
+    13,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "urinary",
+   "label": "Urinary symptoms",
+   "group": "Lymph nodes & abdomen",
+   "points": [
+    -0.66,
+    1.321,
+    -0.66
+   ],
+   "cases_recorded": [
+    0,
+    47,
+    0
+   ]
+  },
+  {
+   "id": "joint_bone",
+   "label": "Joint / bone / back pain",
+   "group": "Skin, joints & nerves",
+   "points": [
+    1.23,
+    -0.578,
+    -0.652
+   ],
+   "cases_recorded": [
+    28,
+    47,
+    0
+   ]
+  },
+  {
+   "id": "muscle_pain",
+   "label": "Muscle pain",
+   "group": "Skin, joints & nerves",
+   "points": [
+    1.11,
+    -1.279,
+    0.169
+   ],
+   "cases_recorded": [
+    11,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "skin",
+   "label": "Skin lesions",
+   "group": "Skin, joints & nerves",
+   "points": [
+    0.719,
+    -0.254,
+    -0.465
+   ],
+   "cases_recorded": [
+    13,
+    47,
+    1
+   ]
+  },
+  {
+   "id": "neuro",
+   "label": "Nerve symptoms / numbness / weakness",
+   "group": "Skin, joints & nerves",
+   "points": [
+    0.169,
+    -0.271,
+    0.102
+   ],
+   "cases_recorded": [
+    11,
+    47,
+    1
+   ]
+  },
+  {
+   "id": "nose",
+   "label": "Blocked nose / sinus problems",
+   "group": "Skin, joints & nerves",
+   "points": [
+    1.038,
+    -1.68,
+    0.642
+   ],
+   "cases_recorded": [
+    9,
+    1,
+    3
+   ]
+  },
+  {
+   "id": "mouth_ulcers",
+   "label": "Mouth ulcers",
+   "group": "Skin, joints & nerves",
+   "points": [
+    0.839,
+    0.759,
+    -1.598
+   ],
+   "cases_recorded": [
+    10,
+    1,
+    3
+   ]
+  }
+ ],
+ "labs": [
+  {
+   "id": "ace",
+   "label": "ACE",
+   "unit": "U/L",
+   "low": 8,
+   "high": 52,
+   "abnormal": "high",
+   "points": [
+    1.62,
+    -0.518,
+    -1.102
+   ],
+   "cases_recorded": [
+    15,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "calcium",
+   "label": "Serum calcium",
+   "unit": "mg/dL",
+   "low": 8.5,
+   "high": 10.5,
+   "abnormal": "high",
+   "points": [
+    0.723,
+    -0.862,
+    0.138
+   ],
+   "cases_recorded": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "crp",
+   "label": "CRP",
+   "unit": "mg/L",
+   "low": 0,
+   "high": 10,
+   "abnormal": "high",
+   "points": [
+    -0.68,
+    0.375,
+    0.305
+   ],
+   "cases_recorded": [
+    3,
+    39,
+    48
+   ]
+  },
+  {
+   "id": "esr",
+   "label": "ESR",
+   "unit": "mm/hr",
+   "low": 0,
+   "high": 20,
+   "abnormal": "high",
+   "points": [
+    -0.474,
+    0.248,
+    0.227
+   ],
+   "cases_recorded": [
+    2,
+    43,
+    48
+   ]
+  },
+  {
+   "id": "hemoglobin",
+   "label": "Hemoglobin",
+   "unit": "g/dL",
+   "low": 12,
+   "high": 17.5,
+   "abnormal": "low",
+   "points": [
+    -1.237,
+    0.395,
+    0.842
+   ],
+   "cases_recorded": [
+    0,
+    40,
+    48
+   ]
+  },
+  {
+   "id": "wbc",
+   "label": "WBC",
+   "unit": "x10^9/L",
+   "low": 4,
+   "high": 11,
+   "abnormal": "high",
+   "points": [
+    -0.347,
+    0.266,
+    0.081
+   ],
+   "cases_recorded": [
+    2,
+    41,
+    48
+   ]
+  },
+  {
+   "id": "lymphocytes",
+   "label": "Lymphocyte count",
+   "unit": "x10^9/L",
+   "low": 1.0,
+   "high": 4.8,
+   "abnormal": "low",
+   "points": [
+    0.277,
+    -0.138,
+    -0.138
+   ],
+   "cases_recorded": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "platelets",
+   "label": "Platelets",
+   "unit": "x10^9/L",
+   "low": 150,
+   "high": 450,
+   "abnormal": "low",
+   "points": [
+    -1.09,
+    -0.09,
+    1.181
+   ],
+   "cases_recorded": [
+    0,
+    0,
+    48
+   ]
+  },
+  {
+   "id": "ldh",
+   "label": "LDH",
+   "unit": "U/L",
+   "low": 140,
+   "high": 250,
+   "abnormal": "high",
+   "points": [
+    -0.545,
+    -0.545,
+    1.09
+   ],
+   "cases_recorded": [
+    0,
+    0,
+    49
+   ]
+  },
+  {
+   "id": "b2m",
+   "label": "Beta-2 microglobulin",
+   "unit": "mg/L",
+   "low": 0.8,
+   "high": 2.5,
+   "abnormal": "high",
+   "points": [
+    -0.064,
+    -1.064,
+    1.128
+   ],
+   "cases_recorded": [
+    0,
+    0,
+    48
+   ]
+  },
+  {
+   "id": "alp",
+   "label": "ALP",
+   "unit": "U/L",
+   "low": 44,
+   "high": 147,
+   "abnormal": "high",
+   "points": [
+    0.962,
+    -0.981,
+    0.019
+   ],
+   "cases_recorded": [
+    3,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "ast",
+   "label": "AST",
+   "unit": "U/L",
+   "low": 0,
+   "high": 40,
+   "abnormal": "high",
+   "points": [
+    0.767,
+    -0.591,
+    -0.176
+   ],
+   "cases_recorded": [
+    3,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "alt",
+   "label": "ALT",
+   "unit": "U/L",
+   "low": 0,
+   "high": 40,
+   "abnormal": "high",
+   "points": [
+    0.767,
+    -0.591,
+    -0.176
+   ],
+   "cases_recorded": [
+    3,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "bilirubin",
+   "label": "Total bilirubin",
+   "unit": "mg/dL",
+   "low": 0.1,
+   "high": 1.2,
+   "abnormal": "high",
+   "points": [
+    1.039,
+    -1.02,
+    -0.02
+   ],
+   "cases_recorded": [
+    2,
+    0,
+    0
+   ]
+  }
+ ],
+ "investigations": [
+  {
+   "id": "cxr",
+   "label": "Chest X-ray",
+   "options": [
+    {
+     "id": "normal",
+     "label": "Normal",
+     "neutral": true,
+     "points": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "id": "bilateral_hilar",
+     "label": "Enlarged lymph nodes on both sides of the chest (bilateral hilar)",
+     "neutral": false,
+     "points": [
+      1.558,
+      -1.071,
+      -0.486
+     ]
+    },
+    {
+     "id": "infiltrates",
+     "label": "Lung infiltrates / nodules",
+     "neutral": false,
+     "points": [
+      0.427,
+      1.19,
+      -1.617
+     ]
+    },
+    {
+     "id": "cavitation",
+     "label": "Cavity in the lung",
+     "neutral": false,
+     "points": [
+      -1.215,
+      2.429,
+      -1.215
+     ]
+    },
+    {
+     "id": "mediastinal_mass",
+     "label": "Mediastinal mass / widening",
+     "neutral": false,
+     "points": [
+      -0.959,
+      -0.681,
+      1.641
+     ]
+    },
+    {
+     "id": "pleural_effusion",
+     "label": "Fluid around the lung (pleural effusion)",
+     "neutral": false,
+     "points": [
+      -1.078,
+      1.2,
+      -0.122
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ct",
+   "label": "CT scan (chest / abdomen)",
+   "options": [
+    {
+     "id": "normal",
+     "label": "Normal",
+     "neutral": true,
+     "points": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "id": "hilar_nodes",
+     "label": "Symmetric hilar / mediastinal lymph nodes",
+     "neutral": false,
+     "points": [
+      1.111,
+      -0.763,
+      -0.348
+     ]
+    },
+    {
+     "id": "perilymphatic",
+     "label": "Small nodules along lymph vessels (perilymphatic)",
+     "neutral": false,
+     "points": [
+      1.969,
+      -0.616,
+      -1.353
+     ]
+    },
+    {
+     "id": "cavitation",
+     "label": "Cavities / tree-in-bud pattern",
+     "neutral": false,
+     "points": [
+      -1.376,
+      2.753,
+      -1.376
+     ]
+    },
+    {
+     "id": "necrotic_nodes",
+     "label": "Necrotic (dead-centre) lymph nodes",
+     "neutral": false,
+     "points": [
+      -1.548,
+      1.774,
+      -0.226
+     ]
+    },
+    {
+     "id": "bulky_mass",
+     "label": "Bulky lymph nodes / mass",
+     "neutral": false,
+     "points": [
+      -1.302,
+      -1.302,
+      2.605
+     ]
+    },
+    {
+     "id": "organ_lesions",
+     "label": "Spleen or liver lesions",
+     "neutral": false,
+     "points": [
+      -1.195,
+      0.39,
+      0.805
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pet",
+   "label": "PET-CT scan",
+   "options": [
+    {
+     "id": "normal",
+     "label": "Normal / no active uptake",
+     "neutral": true,
+     "points": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "id": "symmetric_nodes",
+     "label": "Active symmetric chest lymph nodes",
+     "neutral": false,
+     "points": [
+      0.862,
+      -0.138,
+      -0.723
+     ]
+    },
+    {
+     "id": "mass_multi",
+     "label": "Active mass or many body sites",
+     "neutral": false,
+     "points": [
+      -0.774,
+      0.226,
+      0.548
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tb_test",
+   "label": "TB blood / skin test (IGRA / TST)",
+   "options": [
+    {
+     "id": "positive",
+     "label": "Positive",
+     "neutral": false,
+     "points": [
+      -1.934,
+      2.604,
+      -0.671
+     ]
+    },
+    {
+     "id": "negative",
+     "label": "Negative",
+     "neutral": true,
+     "points": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sputum",
+   "label": "Sputum test (AFB / GeneXpert / culture)",
+   "options": [
+    {
+     "id": "positive",
+     "label": "Positive for TB",
+     "neutral": false,
+     "points": [
+      -1.855,
+      3.71,
+      -1.855
+     ]
+    },
+    {
+     "id": "negative",
+     "label": "Negative",
+     "neutral": true,
+     "points": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "biopsy",
+   "label": "Biopsy / histology",
+   "options": [
+    {
+     "id": "noncaseating",
+     "label": "Non-caseating granulomas",
+     "neutral": false,
+     "points": [
+      2.442,
+      -0.06,
+      -2.382
+     ]
+    },
+    {
+     "id": "caseating",
+     "label": "Caseating (necrotising) granulomas",
+     "neutral": false,
+     "points": [
+      -1.636,
+      3.271,
+      -1.636
+     ]
+    },
+    {
+     "id": "lymphoma_cells",
+     "label": "Lymphoma cells (incl. Reed-Sternberg cells)",
+     "neutral": false,
+     "points": [
+      -1.803,
+      -1.803,
+      3.606
+     ]
+    },
+    {
+     "id": "nonspecific",
+     "label": "Non-specific / inconclusive",
+     "neutral": false,
+     "points": [
+      -0.246,
+      0.754,
+      -0.509
+     ]
+    }
+   ]
+  },
+  {
+   "id": "balf",
+   "label": "Bronchoscopy fluid CD4/CD8 ratio (BALF)",
+   "options": [
+    {
+     "id": "high",
+     "label": "High (above 3.5)",
+     "neutral": false,
+     "points": [
+      1.754,
+      -0.808,
+      -0.946
+     ]
+    },
+    {
+     "id": "normal",
+     "label": "3.5 or lower",
+     "neutral": true,
+     "points": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eye",
+   "label": "Eye exam",
+   "options": [
+    {
+     "id": "uveitis",
+     "label": "Uveitis (eye inflammation)",
+     "neutral": false,
+     "points": [
+      2.234,
+      -0.825,
+      -1.41
+     ]
+    },
+    {
+     "id": "normal",
+     "label": "Normal",
+     "neutral": true,
+     "points": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cardiac",
+   "label": "Heart tests (ECG / echo / cardiac MRI)",
+   "options": [
+    {
+     "id": "abnormal",
+     "label": "Abnormal (conduction block / heart involvement)",
+     "neutral": false,
+     "points": [
+      0.723,
+      0.138,
+      -0.862
+     ]
+    },
+    {
+     "id": "normal",
+     "label": "Normal",
+     "neutral": true,
+     "points": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  }
+ ],
+ "lab_severity": {
+  "high": [
+   1.5,
+   2.0
+  ],
+  "low": [
+   1.15,
+   1.35
+  ],
+  "weights": [
+   0.3333333333333333,
+   0.6666666666666666,
+   1
+  ]
+ },
+ "results": {
+  "accuracy": 0.9037,
+  "balanced_accuracy": 0.8824,
+  "per_disease": {
+   "Sarcoidosis": {
+    "cases": 35,
+    "sensitivity": 0.6857,
+    "specificity": 0.98,
+    "auc": 0.986
+   },
+   "Tuberculosis": {
+    "cases": 48,
+    "sensitivity": 1.0,
+    "specificity": 0.9425,
+    "auc": 1.0
+   },
+   "Lymphoma": {
+    "cases": 52,
+    "sensitivity": 0.9615,
+    "specificity": 0.9277,
+    "auc": 0.988
+   }
+  },
+  "confusion": [
+   [
+    24,
+    5,
+    6
+   ],
+   [
+    0,
+    48,
+    0
+   ],
+   [
+    2,
+    0,
+    50
+   ]
+  ],
+  "without_tests_accuracy": 0.8963,
+  "symptoms_only_accuracy": 0.8815,
+  "without_tests": {
+   "Sarcoidosis": {
+    "cases": 35,
+    "sensitivity": 0.6857,
+    "specificity": 0.97,
+    "auc": 0.9806
+   },
+   "Tuberculosis": {
+    "cases": 48,
+    "sensitivity": 0.9792,
+    "specificity": 0.9425,
+    "auc": 0.9986
+   },
+   "Lymphoma": {
+    "cases": 52,
+    "sensitivity": 0.9615,
+    "specificity": 0.9277,
+    "auc": 0.9759
+   }
+  },
+  "cases": 135,
+  "cases_per_disease": {
+   "Sarcoidosis": 35,
+   "Tuberculosis": 48,
+   "Lymphoma": 52
+  }
+ },
+ "test_vectors": [
+  {
+   "case": "TB-1",
+   "symptoms": [
+    "fever",
+    "fatigue",
+    "night_sweats",
+    "weight_loss",
+    "anorexia_nausea",
+    "cough",
+    "skin"
+   ],
+   "labs": {
+    "crp": 56.0,
+    "esr": 93.0,
+    "hemoglobin": 12.8,
+    "wbc": 12.3
+   },
+   "tests": {
+    "tb_test": "positive",
+    "sputum": "positive"
+   },
+   "expected": [
+    8e-06,
+    0.999882,
+    0.00011
+   ]
+  },
+  {
+   "case": "TB-21",
+   "symptoms": [
+    "fever",
+    "fatigue",
+    "night_sweats",
+    "weight_loss",
+    "urinary"
+   ],
+   "labs": {
+    "crp": 60.0,
+    "esr": 73.0,
+    "hemoglobin": 12.8,
+    "wbc": 8.8
+   },
+   "tests": {
+    "sputum": "positive"
+   },
+   "expected": [
+    4.2e-05,
+    0.997752,
+    0.002206
+   ]
+  },
+  {
+   "case": "TB-41",
+   "symptoms": [
+    "fever",
+    "fatigue",
+    "night_sweats",
+    "weight_loss",
+    "anorexia_nausea",
+    "cough"
+   ],
+   "labs": {
+    "crp": 81.0,
+    "esr": 57.0,
+    "hemoglobin": 9.8,
+    "wbc": 13.1
+   },
+   "tests": {
+    "tb_test": "positive",
+    "sputum": "positive"
+   },
+   "expected": [
+    2e-06,
+    0.999841,
+    0.000157
+   ]
+  },
+  {
+   "case": "LY-15",
+   "symptoms": [
+    "fever",
+    "fatigue",
+    "night_sweats",
+    "weight_loss",
+    "itching",
+    "dyspnea",
+    "mass",
+    "spleen",
+    "liver",
+    "abdominal_pain"
+   ],
+   "labs": {
+    "crp": 91.0,
+    "esr": 110.0,
+    "hemoglobin": 8.1,
+    "wbc": 4.2,
+    "platelets": 95.0,
+    "ldh": 1420.0,
+    "b2m": 7.2
+   },
+   "tests": {},
+   "expected": [
+    0.0,
+    1e-05,
+    0.99999
+   ]
+  },
+  {
+   "case": "SA-7",
+   "symptoms": [
+    "fatigue",
+    "skin"
+   ],
+   "labs": {
+    "ace": 14.2,
+    "crp": 6.56,
+    "wbc": 15.0
+   },
+   "tests": {
+    "tb_test": "negative"
+   },
+   "expected": [
+    0.428424,
+    0.308094,
+    0.263482
+   ]
+  },
+  {
+   "case": "SA-45",
+   "symptoms": [
+    "fatigue",
+    "anorexia_nausea",
+    "cough",
+    "dyspnea"
+   ],
+   "labs": {},
+   "tests": {},
+   "expected": [
+    0.372042,
+    0.597719,
+    0.030239
+   ]
+  }
+ ],
+ "warnings": [
+  "The scan, biopsy, eye and heart test results have no case data yet: their points come from clinical estimates only.",
+  "Each disease comes mostly from its own file, so differences in how the files were filled in can make the test look better than real use.",
+  "The lymphoma file looks generated (no missing values, itching in 92% of cases) - please check with real cases.",
+  "For students and research only. Not for diagnosing patients."
+ ]
+}

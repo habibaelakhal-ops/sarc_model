@@ -1,0 +1,803 @@
+{
+ "classes": [
+  "Sarcoidosis",
+  "Tuberculosis",
+  "Lymphoma"
+ ],
+ "prior_weight": 10,
+ "note": "prior = rough clinical estimate of the share of patients with the finding in [Sarcoidosis, Tuberculosis, Lymphoma]. Blended with the case data (weight 10 cases). Investigation results have no case data and use the estimates only. To be reviewed by a doctor.",
+ "symptoms": [
+  {
+   "id": "fever",
+   "label": "Fever",
+   "group": "General",
+   "prior": [
+    0.25,
+    0.75,
+    0.4
+   ]
+  },
+  {
+   "id": "fatigue",
+   "label": "Fatigue",
+   "group": "General",
+   "prior": [
+    0.6,
+    0.6,
+    0.5
+   ]
+  },
+  {
+   "id": "night_sweats",
+   "label": "Night sweats",
+   "group": "General",
+   "prior": [
+    0.15,
+    0.6,
+    0.35
+   ]
+  },
+  {
+   "id": "weight_loss",
+   "label": "Weight loss",
+   "group": "General",
+   "prior": [
+    0.25,
+    0.6,
+    0.35
+   ]
+  },
+  {
+   "id": "anorexia_nausea",
+   "label": "Loss of appetite / nausea",
+   "group": "General",
+   "prior": [
+    0.15,
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "id": "itching",
+   "label": "Itching (pruritus)",
+   "group": "General",
+   "prior": [
+    0.05,
+    0.05,
+    0.25
+   ]
+  },
+  {
+   "id": "cough",
+   "label": "Cough",
+   "group": "Chest & heart",
+   "prior": [
+    0.5,
+    0.7,
+    0.2
+   ]
+  },
+  {
+   "id": "dyspnea",
+   "label": "Shortness of breath",
+   "group": "Chest & heart",
+   "prior": [
+    0.5,
+    0.4,
+    0.2
+   ]
+  },
+  {
+   "id": "chest_pain",
+   "label": "Chest pain",
+   "group": "Chest & heart",
+   "prior": [
+    0.2,
+    0.2,
+    0.15
+   ]
+  },
+  {
+   "id": "hemoptysis",
+   "label": "Coughing blood",
+   "group": "Chest & heart",
+   "prior": [
+    0.02,
+    0.15,
+    0.02
+   ]
+  },
+  {
+   "id": "palpitations",
+   "label": "Palpitations / heart block",
+   "group": "Chest & heart",
+   "prior": [
+    0.1,
+    0.05,
+    0.03
+   ]
+  },
+  {
+   "id": "lymph_nodes",
+   "label": "Enlarged lymph nodes",
+   "group": "Lymph nodes & abdomen",
+   "prior": [
+    0.3,
+    0.3,
+    0.7
+   ]
+  },
+  {
+   "id": "mass",
+   "label": "Lump / swelling / organ mass",
+   "group": "Lymph nodes & abdomen",
+   "prior": [
+    0.05,
+    0.1,
+    0.5
+   ]
+  },
+  {
+   "id": "spleen",
+   "label": "Enlarged spleen",
+   "group": "Lymph nodes & abdomen",
+   "prior": [
+    0.1,
+    0.05,
+    0.3
+   ]
+  },
+  {
+   "id": "liver",
+   "label": "Enlarged liver",
+   "group": "Lymph nodes & abdomen",
+   "prior": [
+    0.15,
+    0.05,
+    0.25
+   ]
+  },
+  {
+   "id": "abdominal_pain",
+   "label": "Abdominal pain",
+   "group": "Lymph nodes & abdomen",
+   "prior": [
+    0.1,
+    0.1,
+    0.25
+   ]
+  },
+  {
+   "id": "diarrhea",
+   "label": "Chronic diarrhea",
+   "group": "Lymph nodes & abdomen",
+   "prior": [
+    0.05,
+    0.05,
+    0.1
+   ]
+  },
+  {
+   "id": "jaundice",
+   "label": "Jaundice",
+   "group": "Lymph nodes & abdomen",
+   "prior": [
+    0.03,
+    0.02,
+    0.05
+   ]
+  },
+  {
+   "id": "urinary",
+   "label": "Urinary symptoms",
+   "group": "Lymph nodes & abdomen",
+   "prior": [
+    0.02,
+    0.05,
+    0.02
+   ]
+  },
+  {
+   "id": "joint_bone",
+   "label": "Joint / bone / back pain",
+   "group": "Skin, joints & nerves",
+   "prior": [
+    0.3,
+    0.1,
+    0.1
+   ]
+  },
+  {
+   "id": "muscle_pain",
+   "label": "Muscle pain",
+   "group": "Skin, joints & nerves",
+   "prior": [
+    0.15,
+    0.05,
+    0.05
+   ]
+  },
+  {
+   "id": "skin",
+   "label": "Skin lesions",
+   "group": "Skin, joints & nerves",
+   "prior": [
+    0.25,
+    0.1,
+    0.1
+   ]
+  },
+  {
+   "id": "neuro",
+   "label": "Nerve symptoms / numbness / weakness",
+   "group": "Skin, joints & nerves",
+   "prior": [
+    0.1,
+    0.1,
+    0.1
+   ]
+  },
+  {
+   "id": "nose",
+   "label": "Blocked nose / sinus problems",
+   "group": "Skin, joints & nerves",
+   "prior": [
+    0.05,
+    0.02,
+    0.03
+   ]
+  },
+  {
+   "id": "mouth_ulcers",
+   "label": "Mouth ulcers",
+   "group": "Skin, joints & nerves",
+   "prior": [
+    0.05,
+    0.03,
+    0.03
+   ]
+  }
+ ],
+ "labs": [
+  {
+   "id": "ace",
+   "label": "ACE",
+   "unit": "U/L",
+   "low": 8,
+   "high": 52,
+   "abnormal": "high",
+   "prior": [
+    0.6,
+    0.15,
+    0.1
+   ]
+  },
+  {
+   "id": "calcium",
+   "label": "Serum calcium",
+   "unit": "mg/dL",
+   "low": 8.5,
+   "high": 10.5,
+   "abnormal": "high",
+   "prior": [
+    0.15,
+    0.05,
+    0.1
+   ]
+  },
+  {
+   "id": "crp",
+   "label": "CRP",
+   "unit": "mg/L",
+   "low": 0,
+   "high": 10,
+   "abnormal": "high",
+   "prior": [
+    0.4,
+    0.8,
+    0.6
+   ]
+  },
+  {
+   "id": "esr",
+   "label": "ESR",
+   "unit": "mm/hr",
+   "low": 0,
+   "high": 20,
+   "abnormal": "high",
+   "prior": [
+    0.5,
+    0.8,
+    0.7
+   ]
+  },
+  {
+   "id": "hemoglobin",
+   "label": "Hemoglobin",
+   "unit": "g/dL",
+   "low": 12,
+   "high": 17.5,
+   "abnormal": "low",
+   "prior": [
+    0.2,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "id": "wbc",
+   "label": "WBC",
+   "unit": "x10^9/L",
+   "low": 4,
+   "high": 11,
+   "abnormal": "high",
+   "prior": [
+    0.1,
+    0.2,
+    0.2
+   ]
+  },
+  {
+   "id": "lymphocytes",
+   "label": "Lymphocyte count",
+   "unit": "x10^9/L",
+   "low": 1.0,
+   "high": 4.8,
+   "abnormal": "low",
+   "prior": [
+    0.4,
+    0.3,
+    0.3
+   ]
+  },
+  {
+   "id": "platelets",
+   "label": "Platelets",
+   "unit": "x10^9/L",
+   "low": 150,
+   "high": 450,
+   "abnormal": "low",
+   "prior": [
+    0.05,
+    0.1,
+    0.2
+   ]
+  },
+  {
+   "id": "ldh",
+   "label": "LDH",
+   "unit": "U/L",
+   "low": 140,
+   "high": 250,
+   "abnormal": "high",
+   "prior": [
+    0.3,
+    0.3,
+    0.7
+   ]
+  },
+  {
+   "id": "b2m",
+   "label": "Beta-2 microglobulin",
+   "unit": "mg/L",
+   "low": 0.8,
+   "high": 2.5,
+   "abnormal": "high",
+   "prior": [
+    0.4,
+    0.2,
+    0.6
+   ]
+  },
+  {
+   "id": "alp",
+   "label": "ALP",
+   "unit": "U/L",
+   "low": 44,
+   "high": 147,
+   "abnormal": "high",
+   "prior": [
+    0.2,
+    0.1,
+    0.2
+   ]
+  },
+  {
+   "id": "ast",
+   "label": "AST",
+   "unit": "U/L",
+   "low": 0,
+   "high": 40,
+   "abnormal": "high",
+   "prior": [
+    0.2,
+    0.15,
+    0.2
+   ]
+  },
+  {
+   "id": "alt",
+   "label": "ALT",
+   "unit": "U/L",
+   "low": 0,
+   "high": 40,
+   "abnormal": "high",
+   "prior": [
+    0.2,
+    0.15,
+    0.2
+   ]
+  },
+  {
+   "id": "bilirubin",
+   "label": "Total bilirubin",
+   "unit": "mg/dL",
+   "low": 0.1,
+   "high": 1.2,
+   "abnormal": "high",
+   "prior": [
+    0.05,
+    0.05,
+    0.1
+   ]
+  }
+ ],
+ "investigations": [
+  {
+   "id": "cxr",
+   "label": "Chest X-ray",
+   "options": [
+    {
+     "id": "normal",
+     "label": "Normal",
+     "prior": [
+      0.1,
+      0.15,
+      0.5
+     ],
+     "neutral": true
+    },
+    {
+     "id": "bilateral_hilar",
+     "label": "Enlarged lymph nodes on both sides of the chest (bilateral hilar)",
+     "prior": [
+      0.6,
+      0.1,
+      0.15
+     ],
+     "neutral": false
+    },
+    {
+     "id": "infiltrates",
+     "label": "Lung infiltrates / nodules",
+     "prior": [
+      0.2,
+      0.35,
+      0.05
+     ],
+     "neutral": false
+    },
+    {
+     "id": "cavitation",
+     "label": "Cavity in the lung",
+     "prior": [
+      0.01,
+      0.25,
+      0.01
+     ],
+     "neutral": false
+    },
+    {
+     "id": "mediastinal_mass",
+     "label": "Mediastinal mass / widening",
+     "prior": [
+      0.04,
+      0.05,
+      0.25
+     ],
+     "neutral": false
+    },
+    {
+     "id": "pleural_effusion",
+     "label": "Fluid around the lung (pleural effusion)",
+     "prior": [
+      0.02,
+      0.1,
+      0.04
+     ],
+     "neutral": false
+    }
+   ]
+  },
+  {
+   "id": "ct",
+   "label": "CT scan (chest / abdomen)",
+   "options": [
+    {
+     "id": "normal",
+     "label": "Normal",
+     "prior": [
+      0.05,
+      0.1,
+      0.1
+     ],
+     "neutral": true
+    },
+    {
+     "id": "hilar_nodes",
+     "label": "Symmetric hilar / mediastinal lymph nodes",
+     "prior": [
+      0.55,
+      0.15,
+      0.2
+     ],
+     "neutral": false
+    },
+    {
+     "id": "perilymphatic",
+     "label": "Small nodules along lymph vessels (perilymphatic)",
+     "prior": [
+      0.3,
+      0.05,
+      0.03
+     ],
+     "neutral": false
+    },
+    {
+     "id": "cavitation",
+     "label": "Cavities / tree-in-bud pattern",
+     "prior": [
+      0.01,
+      0.35,
+      0.01
+     ],
+     "neutral": false
+    },
+    {
+     "id": "necrotic_nodes",
+     "label": "Necrotic (dead-centre) lymph nodes",
+     "prior": [
+      0.02,
+      0.2,
+      0.05
+     ],
+     "neutral": false
+    },
+    {
+     "id": "bulky_mass",
+     "label": "Bulky lymph nodes / mass",
+     "prior": [
+      0.03,
+      0.03,
+      0.45
+     ],
+     "neutral": false
+    },
+    {
+     "id": "organ_lesions",
+     "label": "Spleen or liver lesions",
+     "prior": [
+      0.04,
+      0.12,
+      0.16
+     ],
+     "neutral": false
+    }
+   ]
+  },
+  {
+   "id": "pet",
+   "label": "PET-CT scan",
+   "options": [
+    {
+     "id": "normal",
+     "label": "Normal / no active uptake",
+     "prior": [
+      0.1,
+      0.1,
+      0.05
+     ],
+     "neutral": true
+    },
+    {
+     "id": "symmetric_nodes",
+     "label": "Active symmetric chest lymph nodes",
+     "prior": [
+      0.6,
+      0.3,
+      0.2
+     ],
+     "neutral": false
+    },
+    {
+     "id": "mass_multi",
+     "label": "Active mass or many body sites",
+     "prior": [
+      0.3,
+      0.6,
+      0.75
+     ],
+     "neutral": false
+    }
+   ]
+  },
+  {
+   "id": "tb_test",
+   "label": "TB blood / skin test (IGRA / TST)",
+   "data": true,
+   "options": [
+    {
+     "id": "positive",
+     "label": "Positive",
+     "prior": [
+      0.05,
+      0.85,
+      0.1
+     ],
+     "neutral": false
+    },
+    {
+     "id": "negative",
+     "label": "Negative",
+     "prior": [
+      0.95,
+      0.15,
+      0.9
+     ],
+     "neutral": true
+    }
+   ]
+  },
+  {
+   "id": "sputum",
+   "label": "Sputum test (AFB / GeneXpert / culture)",
+   "data": true,
+   "options": [
+    {
+     "id": "positive",
+     "label": "Positive for TB",
+     "prior": [
+      0.01,
+      0.7,
+      0.01
+     ],
+     "neutral": false
+    },
+    {
+     "id": "negative",
+     "label": "Negative",
+     "prior": [
+      0.99,
+      0.3,
+      0.99
+     ],
+     "neutral": true
+    }
+   ]
+  },
+  {
+   "id": "biopsy",
+   "label": "Biopsy / histology",
+   "options": [
+    {
+     "id": "noncaseating",
+     "label": "Non-caseating granulomas",
+     "prior": [
+      0.85,
+      0.15,
+      0.03
+     ],
+     "neutral": false
+    },
+    {
+     "id": "caseating",
+     "label": "Caseating (necrotising) granulomas",
+     "prior": [
+      0.02,
+      0.6,
+      0.02
+     ],
+     "neutral": false
+    },
+    {
+     "id": "lymphoma_cells",
+     "label": "Lymphoma cells (incl. Reed-Sternberg cells)",
+     "prior": [
+      0.01,
+      0.01,
+      0.85
+     ],
+     "neutral": false
+    },
+    {
+     "id": "nonspecific",
+     "label": "Non-specific / inconclusive",
+     "prior": [
+      0.12,
+      0.24,
+      0.1
+     ],
+     "neutral": false
+    }
+   ]
+  },
+  {
+   "id": "balf",
+   "label": "Bronchoscopy fluid CD4/CD8 ratio (BALF)",
+   "options": [
+    {
+     "id": "high",
+     "label": "High (above 3.5)",
+     "prior": [
+      0.55,
+      0.1,
+      0.1
+     ],
+     "neutral": false
+    },
+    {
+     "id": "normal",
+     "label": "3.5 or lower",
+     "prior": [
+      0.45,
+      0.9,
+      0.9
+     ],
+     "neutral": true
+    }
+   ]
+  },
+  {
+   "id": "eye",
+   "label": "Eye exam",
+   "options": [
+    {
+     "id": "uveitis",
+     "label": "Uveitis (eye inflammation)",
+     "prior": [
+      0.25,
+      0.03,
+      0.02
+     ],
+     "neutral": false
+    },
+    {
+     "id": "normal",
+     "label": "Normal",
+     "prior": [
+      0.75,
+      0.97,
+      0.98
+     ],
+     "neutral": true
+    }
+   ]
+  },
+  {
+   "id": "cardiac",
+   "label": "Heart tests (ECG / echo / cardiac MRI)",
+   "options": [
+    {
+     "id": "abnormal",
+     "label": "Abnormal (conduction block / heart involvement)",
+     "prior": [
+      0.15,
+      0.1,
+      0.05
+     ],
+     "neutral": false
+    },
+    {
+     "id": "normal",
+     "label": "Normal",
+     "prior": [
+      0.85,
+      0.9,
+      0.95
+     ],
+     "neutral": true
+    }
+   ]
+  }
+ ]
+}

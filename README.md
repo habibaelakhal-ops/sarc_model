@@ -46,3 +46,8 @@ Edit the `labs` section of `config.json` (low / high / max_points).
 Push this folder to a GitHub repo -> share.streamlit.io -> New app -> pick the repo, file `app.py`.
 
 Not a diagnostic tool. Research prototype for a student competition.
+
+
+## Three-disease score (latest)
+
+See [`three_disease/`](three_disease/): sarcoidosis, TB and lymphoma percentages adding up to 100, with all symptoms, labs and test results scored.
