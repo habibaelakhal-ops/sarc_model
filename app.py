@@ -87,10 +87,7 @@ with tab1:
             st.dataframe(bd, hide_index=True, width="stretch")
         else:
             st.info("No findings entered yet.")
-        if level != "Low":
-            st.warning("Suggested next step: rule out TB and lymphoma, then refer for chest CT and biopsy.")
-
-with tab2:
+    with tab2:
     st.subheader(f"Based on {len(df)} published cases "
                  f"({int(df.y.sum())} sarcoidosis, {int((df.y == 0).sum())} look-alike diseases)")
     c1, c2 = st.columns(2)
